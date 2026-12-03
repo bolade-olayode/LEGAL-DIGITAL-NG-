@@ -15,7 +15,7 @@ Legal Digital NG is a full-stack legal technology platform that migrated from Wo
 -  **Advanced Search & Filtering** - Search by year, court, case name, and subject matter
 -  **1,000,000+ Legal Cases** - Comprehensive database of Nigerian court judgments
 -  **Embedded Documents** - View PDFs and Google Docs directly in the browser
--  **Smart Categorization** - 21 court categories and 4,140+ legal topic tags
+-  **Smart Categorization** - 200+ court categories and 50,000+ legal topic tags
 -  **Responsive Design** - Works seamlessly on desktop, tablet, and mobile
 -  **Lightning Fast** - Server-side rendering with Next.js 15 for optimal performance
 -  **Ready for Auth** - Built with Supabase authentication support
